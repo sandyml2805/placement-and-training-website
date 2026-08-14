@@ -1,7 +1,7 @@
 import { FormEvent, useEffect, useState } from 'react'
 import { ArrowUpRight, BookOpen, Bot, CheckCircle2, GraduationCap, LogOut, Menu, MessageCircle, ShieldCheck, Sparkles, UserRound, X } from 'lucide-react'
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:8787'
+const API = import.meta.env.VITE_API_URL || ''
 type User = { id: number; name: string; email: string }
 type Message = { role: 'user' | 'assistant'; content: string; provider?: string }
 
